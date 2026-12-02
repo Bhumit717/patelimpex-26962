@@ -64,8 +64,6 @@ const WEBFLOW_PAGE_IDS: Record<string, string> = {
   "/insights": "6a44eec1ed1af2c4c403df49",
   "/careers": "6a44eec1ed1af2c4c403df3d",
   "/contact": "6a44eec1ed1af2c4c403df47",
-  "/merchandises": "6a44eec1ed1af2c4c403df97",
-  "/checkout": "6a44eec1ed1af2c4c403df62",
   "/qhse": "6a44eec1ed1af2c4c403e02d",
   "/privacy-policy": "6a44eec1ed1af2c4c403df65",
   "/terms-conditions": "6a44eec1ed1af2c4c403df48",
@@ -79,7 +77,6 @@ const getWebflowPageId = (path: string) => {
   if (path === "/more" || path.startsWith("/more/")) return WEBFLOW_PAGE_IDS["/qhse"];
   if (path.startsWith("/insights/")) return "6a44eec1ed1af2c4c403df4a";
   if (path.startsWith("/ai-news/")) return "6a44eec1ed1af2c4c403df4c";
-  if (path.startsWith("/product/")) return "6a44eec1ed1af2c4c403df61";
   return undefined;
 };
 

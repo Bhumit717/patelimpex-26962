@@ -42,12 +42,6 @@
     "description": ""
   },
   {
-    "route": "/merchandises",
-    "file": "/site/merchandises.html",
-    "title": "Merchandises",
-    "description": ""
-  },
-  {
     "route": "/payment-policy",
     "file": "/site/payment-policy.html",
     "title": "Payment Policy",
